@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="wdr-folder" x1="4.5" y1="7.75" x2="29.5" y2="27" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#66C8FF"/>
+      <stop offset="1" stop-color="#3569D4"/>
+    </linearGradient>
+    <linearGradient id="wdr-alert" x1="21" y1="19.25" x2="33" y2="33.75" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD36A"/>
+      <stop offset="1" stop-color="#FF9645"/>
+    </linearGradient>
+    <mask id="wdr-cutout" maskUnits="userSpaceOnUse" x="0" y="0" width="36" height="36">
+      <rect width="36" height="36" fill="#FFFFFF"/>
+      <circle cx="27" cy="26.5" r="9.5" fill="#000000"/>
+    </mask>
+  </defs>
+  <path d="M4.5 10.25c0-1.38 1.12-2.5 2.5-2.5h6.35c.7 0 1.37.28 1.87.78l1.75 1.72h10.03c1.38 0 2.5 1.12 2.5 2.5v10.5c0 1.38-1.12 2.5-2.5 2.5H7c-1.38 0-2.5-1.12-2.5-2.5V10.25Z" fill="url(#wdr-folder)" mask="url(#wdr-cutout)"/>
+  <circle cx="27" cy="26.5" r="7.25" fill="url(#wdr-alert)"/>
+  <path d="M27 22.8v4.1" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="27" cy="29.9" r="1.08" fill="#FFFFFF"/>
+</svg>

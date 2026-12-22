@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Workspace delete reminder",
+    "description": "Adds a reminder before deleting a workspace to back up its project memory (.mnemon) so it is not lost with the workspace folder."
+  }
+}
